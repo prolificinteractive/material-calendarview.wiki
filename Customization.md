@@ -77,7 +77,7 @@ There are similar constants on `MaterialCalendarView` such as `MaterialCalendarV
 The default color of the calendar selector is the one set referenced by `?android:attr/colorAccent` on 5.0+ or `?attr/colorAccent` from the AppCompat library (black as a last resort).
 You can provide a custom color by setting `mcv_selectionColor` in xml, or by calling `setSelectionColor()`.
 
-If you want more control than just color, you can use the [decorator api](DECORATORS.md) to set a [custom selector](CUSTOM_SELECTORS.md).
+If you want more control than just color, you can use the [decorator api](Decorators) to set a [custom selector](Custom Selectors).
 
 
 ## Topbar Options
@@ -123,7 +123,7 @@ You can set custom day labels by passing a `DayFormatter` to the `setDayFormatte
 The default is a `DateFormatDayFormatter`, which uses a `SimpleDateFormat` with format `"d"`.
 
 Unlike the formatters for Header or WeekDays, this formatter returns a String.
-If you want to use spans on your day labels, you will need to use the [decorator api](DECORATORS.md).
+If you want to use spans on your day labels, you will need to use the [decorator api](Decorators).
 
 
 ## Text Appearances
@@ -137,4 +137,4 @@ There are three different text appearances you can set:
 The header text appearance is used for the topbar month label.
 The weekday is for the row of weekday labels, and date is for the individual days.
 
-For date text appearance, make sure you respond to presses and states. [Read more here](CUSTOM_SELECTORS.md).
+For date text appearance, make sure you respond to presses and states. [Read more here](Custom Selectors).
