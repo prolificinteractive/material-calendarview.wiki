@@ -12,12 +12,12 @@ Check out most of the customization options [here](Customization).
 Some of the customization can be made using a builder. Using a builder for those parameters helps preventing bugs and improves performances.
 Those parameters are:
 
-- [First Day Of Week](CUSTOMIZATION_BUILDER.md#first-day-of-the-week)
-- [Minimum Date](CUSTOMIZATION_BUILDER.md#date-ranges)
-- [Maximum Date](CUSTOMIZATION_BUILDER.md#date-ranges)
-- [Calendar Display Mode](CUSTOMIZATION_BUILDER.md#calendar-display-mode)
+- [First Day Of Week](Customization_Option#first-day-of-the-week)
+- [Minimum Date](Customization_Builder.md#date-ranges)
+- [Maximum Date](Customization_Builder.md#date-ranges)
+- [Calendar Display Mode](Customization_Builder.md#calendar-display-mode)
 
-The documentation is available [here](CUSTOMIZATION_BUILDER.md).
+The documentation is available [here](Customization_Builder).
 
 ## Events, Highlighting, Custom Selectors, and More!
 
