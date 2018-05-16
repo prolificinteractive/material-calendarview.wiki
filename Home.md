@@ -13,20 +13,19 @@ Some of the customization can be made using a builder. Using a builder for those
 Those parameters are:
 
 - [First Day Of Week](Customization#first-day-of-the-week)
-- [Minimum Date](Customization-Builder#date-ranges)
-- [Maximum Date](Customization-Builder#date-ranges)
+- [Minimum/Maximum Date](Customization-Builder#date-ranges)
 - [Calendar Display Mode](Customization-Builder#calendar-display-mode)
 
-The documentation is available [here](Customization_Builder).
+The documentation is available [here](Customization-Builder).
 
 ## Events, Highlighting, Custom Selectors, and More!
 
-All of this and more can be done via the decorator api. Please check out the [decorator documentation](DECORATORS.md).
+All of this and more can be done via the decorator api. Please check out the [decorator documentation](Decorators).
 
 ## Custom Selectors and Colors
 
 If you provide custom drawables or colors, you'll want to make sure they respond to state.
-Check out the [documentation for custom states](CUSTOM_SELECTORS.md).
+Check out the [documentation for custom states](Custom-Selectors).
 
 ## TODO
 
