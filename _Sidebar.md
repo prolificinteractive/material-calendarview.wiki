@@ -1,6 +1,6 @@
 * [[Home]]
   * [[Customization]]
-    * [[Customization Builder#tile-size]]
+    * [[Customization#tile-size]]
   * [[Customization Builder]]
   * [[Decorators]]
   * [[Custom Selectors]]
