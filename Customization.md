@@ -1,6 +1,3 @@
-Customization Options
-=====================
-
 ```xml
 <com.prolificinteractive.materialcalendarview.MaterialCalendarView
     xmlns:app="http://schemas.android.com/apk/res-auto"
