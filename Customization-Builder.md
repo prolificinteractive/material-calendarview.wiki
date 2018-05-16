@@ -1,6 +1,3 @@
-State builder
-=============
-
 Certain parameters are only modifiable using the state builder of the `MaterialCalendarView`.
 Using the builder prevents from updating the view each time one of the setters is called. The view is updated when calling `Builder#commit()` and that improve performances.
 Previously, the fields could be customize using casual setters.
