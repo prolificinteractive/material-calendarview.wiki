@@ -49,7 +49,7 @@ An easy way to be more efficient is to convert your data to `CalendarDay`s outsi
 ## Responding To State
 
 If you provide custom drawables, make sure they respond to touches and states.
-Read more in the [custom selector documentation](CUSTOM_SELECTORS.md).
+Read more in the [custom selector documentation](Custom-Selectors).
 
 ## Examples
 
