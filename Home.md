@@ -5,7 +5,7 @@ This is where in depth documentation will be going.
 
 ## Customization Options
 
-Check out most of the customization options [here](CUSTOMIZATION.md).
+Check out most of the customization options [here](Customization).
 
 ## Customization using state builder
 
