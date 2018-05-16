@@ -1,6 +1,3 @@
-Documentation
-=============
-
 This is where in depth documentation will be going.
 
 ## Customization Options
