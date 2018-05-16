@@ -1,6 +1,3 @@
-DayViewDecorators
-=================
-
 The decorator API is a flexible way to customize individual days.
 Specifically, it allows you to:
 
