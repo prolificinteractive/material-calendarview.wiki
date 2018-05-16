@@ -1,6 +1,3 @@
-Custom Selectors
-================
-
 This doc describes how to create custom stateful drawables and colors to be used in the view.
 
 ## Stateful-ness in Material CalendarView
