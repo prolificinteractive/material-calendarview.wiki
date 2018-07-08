@@ -27,7 +27,7 @@ The `decorate()` method provides you with a `DayViewFacade` that has four method
     * Allows you to set a span on the entire day label.
     * We provide a `DotSpan` that draws a dot centered below the label.
     * For an introduction to spans, see [this article](http://androidcocktail.blogspot.com/2014/03/android-spannablestring-example.html).
-    * If you want to learn more about custom spans, check out [this article](http://flavienlaurent.com/blog/2014/01/31/spans/).
+    * If you want to learn more about custom spans, check out [this article](http://old.flavienlaurent.com/blog/2014/01/31/spans/).
     * The span is set using `setSpan(yourSpan, 0, label.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);`
 4. `setDaysDisabled(boolean)`
     * Allows you to disable and re-enable days.
