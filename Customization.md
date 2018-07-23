@@ -38,20 +38,35 @@ The view is 7 tiles wide and 8 tiles high (with the top bar visible).
 
 You also have the possibility to use `tileWidth` and `tileHeight` separately. I would recommend using either `tileSize` or, `tileWidth` and `tileHeight`.
 
-
 ## Date Selection
 
 We support four modes of selection: single, multiple, range or none. The default is single selection.
-The mode can be changed by calling `setSelectionMode()` and passing the appropriate constant (`SELECTION_MODE_NONE`, `SELECTION_MODE_SINGLE`, `SELECTION_MODE_RANGE` or `SELECTION_MODE_MULTIPLE`).
-If you change to single selection, all selected days except the last selected will be cleared.
-If you change to none or range, all selected days will be cleared.
+
+### XML
+
+You can set the selection mode using `app:mcv_selectionMode="single"` in xml with possible values being: 
+- `none`,
+- `single`,
+- `multiple`,
+- `range`.
+
+### Programmatically 
+
+The mode can be changed by calling `setSelectionMode()` and passing the appropriate constant 
+- `SELECTION_MODE_NONE`, 
+- `SELECTION_MODE_SINGLE`, 
+- `SELECTION_MODE_RANGE`,
+- `SELECTION_MODE_MULTIPLE`.
+
+### Behavior, Getters and Setters
+
+If you change to single selection, all selected days except the last selected will be cleared. If you change to none or range, all selected days will be cleared.
 
 You can set an `OnDateSelectedListener` to listen for selections, make sure to take into account multiple calls for the same date and state. In case of range selection, use `OnRangeSelectedListener` which returns the list of date from the range including first and last.
 You can manually select or deselect dates by calling `setDateSelected()`.
 Use `setSelectedDate()` to clear the current selection(s) and select the provided date.
 
 There are also: `clearSelection()`, `getSelectedDates()`, and `getSelectionMode()`; which should work as you would expect.
-
 
 ## Showing Other Dates
 
