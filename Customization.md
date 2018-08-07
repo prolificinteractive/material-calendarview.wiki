@@ -4,7 +4,7 @@
     android:id="@+id/calendarView"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    app:mcv_showOtherDates="boolean"
+    app:mcv_showOtherDates="option"
     app:mcv_arrowColor="color"
     app:mcv_selectionColor="color"
     app:mcv_headerTextAppearance="style"
