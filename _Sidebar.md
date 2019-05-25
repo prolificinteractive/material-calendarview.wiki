@@ -3,4 +3,3 @@
   * [[Customization Builder]]
   * [[Decorators]]
   * [[Custom Selectors]]
-  * [[Custom Selectors]]
