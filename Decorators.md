@@ -86,7 +86,7 @@ public class EventDecorator implements DayViewDecorator {
 ## Example addDecorators in Kotlin
 
 #### Util
-Create new util file, the example like this
+Create new util file, the example like this :
 ``` kotlin
 package YOUR_PACKAGE
 
