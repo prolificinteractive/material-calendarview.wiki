@@ -51,7 +51,7 @@ An easy way to be more efficient is to convert your data to `CalendarDay`s outsi
 If you provide custom drawables, make sure they respond to touches and states.
 Read more in the [custom selector documentation](Custom-Selectors).
 
-## Examples
+## Example In Java
 
 This section details some example uses.
 You can also check out the sample app's `BasicActivityDecorated` activity for some examples.
@@ -81,4 +81,61 @@ public class EventDecorator implements DayViewDecorator {
         view.addSpan(new DotSpan(5, color));
     }
 }
+```
+
+## Example In Kotlin
+
+#### Util
+Create new util file, the example like this
+``` kotlin
+package YOUR_PACKAGE
+
+import android.R
+import android.app.Activity
+import android.graphics.drawable.Drawable
+import androidx.core.content.ContextCompat
+import com.prolificinteractive.materialcalendarview.CalendarDay
+import com.prolificinteractive.materialcalendarview.DayViewDecorator
+import com.prolificinteractive.materialcalendarview.DayViewFacade
+
+class CurrentDayDecorator(context: Activity?, currentDay: CalendarDay) : DayViewDecorator {
+    private val drawable: Drawable?
+    var myDay = currentDay
+    override fun shouldDecorate(day: CalendarDay): Boolean {
+        return day == myDay
+    }
+
+    override fun decorate(view: DayViewFacade) {
+        view.setSelectionDrawable(drawable!!)
+    }
+
+    init {
+        drawable = ContextCompat.getDrawable(context!!, R.drawable.checkbox_off_background)
+    }
+}
+```
+
+#### XML View
+``` xml
+<com.prolificinteractive.materialcalendarview.MaterialCalendarView
+        android:id="@+id/calendarView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:mcv_showOtherDates="other_months" />
+```
+
+#### Usage in Fragment
+``` kotlin
+lateinit var widget: MaterialCalendarView
+val activity = getActivity() as MainActivity
+widget = view.findViewById(R.id.calendarView) as MaterialCalendarView
+
+val mydate=CalendarDay.from(2020,  12, 31) // year, month, date
+widget.addDecorators(CurrentDayDecorator(activity, mydate))
+```
+
+#### Usage in Activity
+``` kotlin
+val mydate=CalendarDay.from(2020,  12, 31) // year, month, date
+calendarView.addDecorators(CurrentDayDecorator(this, mydate))
 ```
