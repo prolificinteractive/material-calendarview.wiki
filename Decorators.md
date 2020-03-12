@@ -51,7 +51,7 @@ An easy way to be more efficient is to convert your data to `CalendarDay`s outsi
 If you provide custom drawables, make sure they respond to touches and states.
 Read more in the [custom selector documentation](Custom-Selectors).
 
-## Example In Java
+## Example (Java)
 
 This section details some example uses.
 You can also check out the sample app's `BasicActivityDecorated` activity for some examples.
@@ -83,7 +83,7 @@ public class EventDecorator implements DayViewDecorator {
 }
 ```
 
-## Example In Kotlin
+## Example addDecorators in Kotlin
 
 #### Util
 Create new util file, the example like this
