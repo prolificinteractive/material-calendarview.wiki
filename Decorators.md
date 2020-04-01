@@ -128,7 +128,7 @@ class CurrentDayDecorator(context: Activity?, currentDay: CalendarDay) : DayView
 #### Usage in Fragment
 ``` kotlin
 lateinit var widget: MaterialCalendarView
-val activity = getActivity() as MainActivity
+val activity = getActivity() as ACTIVITY_NAME
 widget = view.findViewById(R.id.calendarView) as MaterialCalendarView
 
 val mydate=CalendarDay.from(2020,  12, 31) // year, month, date
@@ -138,5 +138,5 @@ widget.addDecorators(CurrentDayDecorator(activity, mydate))
 #### Usage in Activity
 ``` kotlin
 val mydate=CalendarDay.from(2020,  12, 31) // year, month, date
-calendarView.addDecorators(CurrentDayDecorator(this, mydate))
+calendarView.addDecorators(CurrentDayDecorator(this@ACTIVITY_NAME, mydate))
 ```
