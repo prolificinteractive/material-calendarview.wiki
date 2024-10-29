@@ -102,11 +102,6 @@ If you want more control than just color, you can use the [decorator api](Decora
 You can hide or show the topbar (arrow buttons and month label) by calling `setTopbarVisible(boolean)`
 The default is visible.
 
-### Arrow Color
-
-You can change the topbar arrow colors by setting `mcv_arrowColor` in xml, or calling `setArrowColor(int)`.
-This will color the left and right arrow masks using a color filter.
-
 ### Arrow Masks
 
 Arrow masks are drawables that will be colored with arrow color and be drawn for previous and next month buttons.
